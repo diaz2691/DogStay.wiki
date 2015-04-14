@@ -6,4 +6,3 @@ Welcome to the DogStay wiki!
 * Contributing
 * Documentation
 
-## 
