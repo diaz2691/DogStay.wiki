@@ -1,1 +1,1 @@
-![DogStay Database schema](file:///Users/adileneconstante/Desktop/DogStayDBS.png)
+![DogStay Database](http://s23.postimg.org/3xdeyx75n/Dog_Stay_DBS.png)
