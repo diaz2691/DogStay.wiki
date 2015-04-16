@@ -1,1 +1,1 @@
-Welcome to the DogStay wiki!
+We are currently using AW because it is free. 
