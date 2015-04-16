@@ -1,0 +1,1 @@
+![](file:///C:/Users/MMonse/Downloads/registrationDiagram.png)
