@@ -1,1 +1,1 @@
-![](file:///C:/Users/MMonse/Downloads/registrationDiagram.png)
+![](http://postimg.org/image/u8pdqn1f5/)![](file:///C:/Users/MMonse/Downloads/registrationDiagram.png)
