@@ -1,0 +1,1 @@
+[DgStay - Vision Document](https://docs.google.com/a/csumb.edu/document/d/1tSvml8_kLTgK2nJjukaHKiHB3BOP5Cjp5KpeqkVquHk/edit?usp=sharing)
