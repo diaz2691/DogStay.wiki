@@ -1,1 +1,1 @@
-Do this
+For the automated build process and continuous integration we used Travis. Travis is open-source and works along Github. Travis would run our project every time a change was made to the project Github repository. 
